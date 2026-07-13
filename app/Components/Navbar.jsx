@@ -7,7 +7,7 @@ import React from 'react'
 const Navbar = () => {
   const pathname = usePathname();
 
- if(pathname.startsWith('/player/admin')){
+ if(pathname.startsWith('/player')){
   return (null)
  }
   return (
